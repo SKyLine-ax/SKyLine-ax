@@ -1,6 +1,6 @@
 ## Info
 [![Discord](https://img.shields.io/badge/-Discord-5865F2?style=for-the-badge&logo=discord&logoColor=white)](https://discord.com/users/938136346147582045)
-[![Telegram](https://img.shields.io/badge/-Telegram-26A5E4?style=for-the-badge&logo=telegram&logoColor=white)](https://t.me/razzvet13)
+
 
 ## Stats
 
@@ -29,8 +29,6 @@
 ![PostgreSQL](https://img.shields.io/badge/postgresql-4169e1?style=for-the-badge&logo=postgresql&logoColor=white)
 
 ### Operating systems:
-![Windows](https://custom-icon-badges.demolab.com/badge/Windows-bfe0f5?logo=windows&amp;logoColor=white&amp;style=for-the-badge)
-![Android](https://img.shields.io/badge/Android-3A8533?logo=android&logoColor=white&style=for-the-badge)
 ![Kali](https://img.shields.io/badge/Kali-268BEE?style=for-the-badge&logo=kalilinux&logoColor=white)
 ![Arch Linux](https://img.shields.io/badge/Arch%20Linux-1793D1?style=for-the-badge&logo=arch-linux&logoColor=fff)
 
