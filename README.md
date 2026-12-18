@@ -4,7 +4,7 @@
 
 ## Stats
 
-![Cs](https://github-readme-activity-graph.vercel.app/graph?username=SKyLine-ax&theme=github-dark&hide_border=true&days=14&custom_title=Contribution%20Graph%20(last%2014%20days))
+!(https://github-readme-activity-graph.vercel.app/graph?username=SKyLine-ax&theme=github-dark&hide_border=true&days=14&custom_title=Contribution%20Graph%20(last%2014%20days))
 
 <p align="center">
     <img src="https://streak-stats.demolab.com?user=SKyLine-ax%20&theme=transparent&hide_border=true" alt="GitHub Streak" />
